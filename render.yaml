@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: yanxuan-demo
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: DATABASE_PATH
+        value: /tmp/yanxuan-demo.db

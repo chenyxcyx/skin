@@ -1,0 +1,457 @@
+[
+  {
+    "id": "P001",
+    "name": "云感温和洁面乳",
+    "aliases": [
+      "温和洁面",
+      "氨基酸洁面"
+    ],
+    "brand": "栖木实验室",
+    "category": "洁面",
+    "step": "清洁",
+    "price": 69,
+    "skin": [
+      "干皮",
+      "中性皮",
+      "敏感倾向"
+    ],
+    "tags": [
+      "温和",
+      "无香精",
+      "日常"
+    ],
+    "ingredients": [
+      "甘油",
+      "氨基酸表活"
+    ],
+    "texture": "乳液",
+    "description": "模拟商品：基础清洁类样例，适合展示商品所属步骤。",
+    "cautions": "商品、成分与价格均为虚构演示信息。",
+    "rating": 4.7,
+    "reviews": 1280
+  },
+  {
+    "id": "P002",
+    "name": "轻润屏障保湿乳",
+    "aliases": [
+      "保湿乳",
+      "轻润乳"
+    ],
+    "brand": "白昼研究所",
+    "category": "乳液",
+    "step": "保湿",
+    "price": 99,
+    "skin": [
+      "干皮",
+      "中性皮",
+      "混合皮"
+    ],
+    "tags": [
+      "保湿",
+      "清爽",
+      "无香精"
+    ],
+    "ingredients": [
+      "甘油",
+      "神经酰胺"
+    ],
+    "texture": "乳液",
+    "description": "模拟商品：保湿类样例，可用于展示预算和肤感偏好筛选。",
+    "cautions": "商品、成分与价格均为虚构演示信息。",
+    "rating": 4.6,
+    "reviews": 860
+  },
+  {
+    "id": "P003",
+    "name": "清透日间防护乳",
+    "aliases": [
+      "防晒乳",
+      "日间防护"
+    ],
+    "brand": "晴屿",
+    "category": "防晒",
+    "step": "日间护理",
+    "price": 119,
+    "skin": [
+      "油皮",
+      "混合皮",
+      "中性皮"
+    ],
+    "tags": [
+      "日间",
+      "清爽",
+      "防护"
+    ],
+    "ingredients": [
+      "虚构防护成分A"
+    ],
+    "texture": "乳液",
+    "description": "模拟商品：用于演示流程中日间防护的位置。",
+    "cautions": "虚构样例，不代表真实产品或防护能力。",
+    "rating": 4.5,
+    "reviews": 540
+  },
+  {
+    "id": "P004",
+    "name": "舒缓保湿精华水",
+    "aliases": [
+      "精华水",
+      "补水精华水"
+    ],
+    "brand": "雾山",
+    "category": "化妆水",
+    "step": "补水/保湿",
+    "price": 89,
+    "skin": [
+      "干皮",
+      "中性皮",
+      "混合皮"
+    ],
+    "tags": [
+      "保湿",
+      "舒缓",
+      "轻薄"
+    ],
+    "ingredients": [
+      "泛醇",
+      "甘油"
+    ],
+    "texture": "水状",
+    "description": "模拟商品：用于展示商品名称与流程环节的对应关系。",
+    "cautions": "商品、成分与价格均为虚构演示信息。",
+    "rating": 4.4,
+    "reviews": 390
+  },
+  {
+    "id": "P005",
+    "name": "简配日常面霜",
+    "aliases": [
+      "面霜",
+      "保湿霜"
+    ],
+    "brand": "栖木实验室",
+    "category": "面霜",
+    "step": "保湿",
+    "price": 129,
+    "skin": [
+      "干皮",
+      "敏感倾向"
+    ],
+    "tags": [
+      "保湿",
+      "滋润",
+      "无香精"
+    ],
+    "ingredients": [
+      "角鲨烷",
+      "甘油"
+    ],
+    "texture": "霜状",
+    "description": "模拟商品：与保湿乳作类别对比的样例。",
+    "cautions": "商品、成分与价格均为虚构演示信息。",
+    "rating": 4.8,
+    "reviews": 2100
+  },
+  {
+    "id": "P006",
+    "name": "轻薄日用隔离霜",
+    "aliases": [
+      "隔离",
+      "妆前乳"
+    ],
+    "brand": "晴屿",
+    "category": "妆前/日间",
+    "step": "日间护理/妆前",
+    "price": 109,
+    "skin": [
+      "油皮",
+      "混合皮"
+    ],
+    "tags": [
+      "轻薄",
+      "妆前",
+      "清爽"
+    ],
+    "ingredients": [
+      "虚构成分B"
+    ],
+    "texture": "乳液",
+    "description": "模拟商品：展示商品名称可能涉及日间护肤与妆前环节。",
+    "cautions": "虚构样例，具体用途应以真实商品说明为准。",
+    "rating": 4.3,
+    "reviews": 270
+  },
+  {
+    "id": "P007",
+    "name": "赫莲娜活颜至浓修护晚霜（黑绷带）",
+    "aliases": [
+      "黑绷带",
+      "赫莲娜黑绷带",
+      "HR黑绷带"
+    ],
+    "brand": "HR 赫莲娜",
+    "category": "面霜",
+    "step": "晚间护理/保湿/抗老",
+    "price": 3980,
+    "skin": [],
+    "tags": [
+      "晚霜",
+      "面霜",
+      "玻色因",
+      "50%玻色因溶液",
+      "抗老",
+      "修护",
+      "紧致"
+    ],
+    "ingredients": [
+      "玻色因（50%溶液）",
+      "腺苷",
+      "甘草酸二钾"
+    ],
+    "texture": "霜状",
+    "description": "官方商品页当前列示50ml ¥3980，并标注50%玻色因溶液与修护抗老定位；该条目是候选锚点，不作为独立功效验证。",
+    "cautions": "不同版本/渠道需核对包装；品牌宣称不等于独立功效验证，黑绷带完整INCI仍未录入。",
+    "rating": null,
+    "reviews": null,
+    "usage": "品牌官方页面说明：建议早晚均可使用；页面问答建议取约一颗黄豆大小，在掌心轻微揉按开后涂抹于面部。不同版本/地区包装说明可能不同，请以实物说明为准。",
+    "source": "https://www.helenarubinstein.cn/product/HRZNXHWS/",
+    "sourceLabel": "HR赫莲娜中国官方网站 · 活颜至浓修护晚霜",
+    "size_ml": 50,
+    "official_price_checked_at": "2026-12-06",
+    "net_content_ml": 50,
+    "official_pairing_recommendations": [
+      "白绷带面霜",
+      "小露珠饱满水",
+      "小针管精华"
+    ],
+    "official_pairing_note": "品牌官方页面列出的推荐搭配；仅记录品牌建议，不表示对所有组合的兼容性验证，也不构成完整禁配清单。",
+    "official_pairing_checked_at": "2026-12-06"
+  },
+  {
+    "id": "P008",
+    "name": "清爽平衡化妆水",
+    "aliases": [
+      "控油水",
+      "清爽化妆水"
+    ],
+    "brand": "白昼研究所",
+    "category": "化妆水",
+    "step": "补水/保湿",
+    "price": 79,
+    "skin": [
+      "油皮",
+      "混合皮"
+    ],
+    "tags": [
+      "清爽",
+      "日常",
+      "控油诉求"
+    ],
+    "ingredients": [
+      "烟酰胺",
+      "甘油"
+    ],
+    "texture": "水状",
+    "description": "模拟商品：用于演示按肤感偏好和类别检索。",
+    "cautions": "商品、成分与价格均为虚构演示信息。",
+    "rating": 4.2,
+    "reviews": 410
+  },
+  {
+    "id": "P009",
+    "name": "轻感焕肤精华",
+    "aliases": [
+      "果酸精华",
+      "焕肤精华"
+    ],
+    "brand": "雾山",
+    "category": "精华",
+    "step": "精华",
+    "price": 109,
+    "skin": [
+      "油皮",
+      "混合皮"
+    ],
+    "tags": [
+      "精华",
+      "焕肤",
+      "晚间"
+    ],
+    "ingredients": [
+      "乳酸（模拟）"
+    ],
+    "texture": "精华液",
+    "description": "模拟商品：作为活性成分信息展示与流程规划的演示条目。",
+    "cautions": "虚构商品与配方；不据此推断真实产品适用性。",
+    "rating": 4.1,
+    "reviews": 180
+  },
+  {
+    "id": "P010",
+    "name": "维C亮肤精华样例",
+    "aliases": [
+      "维C精华",
+      "VC精华"
+    ],
+    "brand": "晴屿",
+    "category": "精华",
+    "step": "精华",
+    "price": 139,
+    "skin": [
+      "中性皮",
+      "混合皮"
+    ],
+    "tags": [
+      "精华",
+      "日间/夜间以说明为准"
+    ],
+    "ingredients": [
+      "维生素C衍生物（模拟）"
+    ],
+    "texture": "精华液",
+    "description": "模拟商品：仅用于产品信息查询和流程演示。",
+    "cautions": "虚构成分和产品，不构成护肤建议。",
+    "rating": 4.0,
+    "reviews": 320
+  },
+  {
+    "id": "P011",
+    "name": "夜间修护精华样例",
+    "aliases": [
+      "视黄醇精华",
+      "A醇精华"
+    ],
+    "brand": "栖木实验室",
+    "category": "精华",
+    "step": "精华",
+    "price": 149,
+    "skin": [
+      "中性皮",
+      "混合皮"
+    ],
+    "tags": [
+      "精华",
+      "夜间"
+    ],
+    "ingredients": [
+      "视黄醇（模拟）"
+    ],
+    "texture": "精华液",
+    "description": "模拟商品：用于解释产品类别和流程位置。",
+    "cautions": "虚构商品与配方；活性成分使用须遵循真实包装说明。",
+    "rating": 4.1,
+    "reviews": 220
+  },
+  {
+    "id": "P012",
+    "name": "舒润修护乳霜样例",
+    "aliases": [
+      "修护霜",
+      "舒缓面霜"
+    ],
+    "brand": "雾山",
+    "category": "面霜",
+    "step": "保湿",
+    "price": 119,
+    "skin": [
+      "干皮",
+      "中性皮",
+      "敏感倾向"
+    ],
+    "tags": [
+      "保湿",
+      "舒缓",
+      "滋润"
+    ],
+    "ingredients": [
+      "泛醇",
+      "神经酰胺"
+    ],
+    "texture": "霜状",
+    "description": "模拟商品：作为保湿产品对比候选。",
+    "cautions": "商品、成分与价格均为虚构演示信息。",
+    "rating": 4.5,
+    "reviews": 510
+  },
+  {
+    "id": "P013",
+    "name": "修丽可 A.G.E.面霜",
+    "aliases": [
+      "修丽可AGE面霜",
+      "A.G.E.精华霜",
+      "AGE面霜"
+    ],
+    "brand": "修丽可",
+    "category": "面霜",
+    "step": "保湿/抗老",
+    "price": 1920,
+    "size_ml": 48,
+    "official_price_checked_at": "2026-12-06",
+    "skin": [],
+    "tags": [
+      "面霜",
+      "玻色因",
+      "30%玻色因溶液",
+      "抗糖",
+      "抗老",
+      "紧致",
+      "淡纹",
+      "轻奢"
+    ],
+    "ingredients": [
+      "玻色因（30%溶液）",
+      "复合抗糖精粹（4.4%）",
+      "甘草酸二钾（0.2%）"
+    ],
+    "texture": "霜状",
+    "description": "品牌官网列示48ml ¥1920、30%玻色因溶液；与黑绷带同为抗老面霜且有共享成分标签，可作为“同类、较低官方标价”的比较候选。社区常见对比不代表配方或效果等同。",
+    "cautions": "当前黑绷带官方页列示50%玻色因溶液，A.G.E.为30%；价格与成分均按品牌官网页面记录，实际活动价会变化。公开卖点不等于完整INCI或独立功效结论。",
+    "rating": null,
+    "reviews": null,
+    "source": "https://www.skinceuticals.com.cn/product/S0506300/",
+    "sourceLabel": "修丽可中国官网 · A.G.E.面霜",
+    "community_note": "第三方社区内容常将A.G.E.面霜与黑绷带放在同一价格/成分讨论中；这是用户讨论线索，不是官方“平替”认证。",
+    "community_source": "https://post.smzdm.com/p/awwkmqq2/",
+    "community_sourceLabel": "社区内容二次整理（含小红书观点转述）",
+    "net_content_ml": 48
+  },
+  {
+    "id": "P014",
+    "name": "巴黎欧莱雅小蜜罐面霜（滋润版）",
+    "aliases": [
+      "欧莱雅小蜜罐",
+      "小蜜罐面霜",
+      "小蜜罐滋润版"
+    ],
+    "brand": "巴黎欧莱雅",
+    "category": "面霜",
+    "step": "保湿/抗老",
+    "price": 339,
+    "size_ml": 60,
+    "official_price_checked_at": "2026-12-06",
+    "skin": [],
+    "tags": [
+      "面霜",
+      "玻色因",
+      "胜肽",
+      "紧致",
+      "抗老",
+      "滋润"
+    ],
+    "ingredients": [
+      "玻色因（官方页面未列明浓度）",
+      "胜肽（品牌宣传）"
+    ],
+    "texture": "滋润霜",
+    "description": "品牌官网当前商品页列示60ml ¥339，并以“玻色因+胜肽”作卖点；可作为低预算同品类候选，但不能据此认为与黑绷带有相同浓度、配方或效果。价格已于2026-12-06核验，可能变化。",
+    "cautions": "官网商品页当前展示滋润版价格；活动/规格价格会变。完整成分与个人适用性需查看当前商品包装和官方详情。",
+    "rating": null,
+    "reviews": null,
+    "source": "https://www.lorealparis.com.cn/product/SC596/",
+    "sourceLabel": "巴黎欧莱雅中国官网 · 小蜜罐面霜",
+    "community_note": "第三方社区内容曾转述小红书用户将小蜜罐与黑绷带作价位对照；仅作社区讨论线索，不能当作效果等同证据。",
+    "community_source": "https://post.smzdm.com/p/awwkmqq2/",
+    "community_sourceLabel": "社区内容二次整理（含小红书观点转述）",
+    "net_content_ml": 60
+  }
+]
